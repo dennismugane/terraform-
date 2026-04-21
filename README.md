@@ -51,6 +51,7 @@ Relying on "Click-Ops" (clicking around the cloud console) is a major liability,
 ## 🛠️ The Terraform Workflow (in Practice)
 
 During my Day 1 testing, I ran into a classic scenario. I was working in **WSL Ubuntu** and tried to use a "short" command:
+I had to run alias tf=terraform for tf to be accepted as a command
 
 ```bash
 # My Attempt
