@@ -1,0 +1,7 @@
+# Local terraform state and binaries
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+override.tf
